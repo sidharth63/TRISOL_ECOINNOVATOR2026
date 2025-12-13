@@ -1,5 +1,3 @@
-# TRISOL_ECOINNOVATOR2026
-This project implements an end-to-end solar photovoltaic (PV) detection pipeline using satellite imagery. It uses a hosted Roboflow object detection model to identify solar panels, generate predictions, and evaluate results. The solution is fully automated, reproducible, and designed for EcoInnovators Ideathon 2026.
 # EcoInnovators PV Detection Model
 
 ## Model Overview
@@ -163,7 +161,7 @@ If you use this model in your research, please cite:
 ```bibtex
 @misc{ecoinnovators_pv_2026,
   title={EcoInnovators PV Detection Model for Satellite Imagery},
-  author={ROMPICHARLA SIDDHARTH},
+  author={Dr. S. Pitchumani Angayarkanni},
   year={2026},
   institution={Aarupadai Veedu Institute of Technology},
   note={EcoInnovators Ideathon 2026}
@@ -173,9 +171,9 @@ If you use this model in your research, please cite:
 ### Contact
 
 For questions about the model or technical support:
-- **Author**:ROMPICHARLA SIDDHARTH
+- **Author**: Dr. S. Pitchumani Angayarkanni
 - **Institution**: AVIT, VMRF-DU, Chennai
-- **Email**: [ROMPICHARLA.SIDDHARTH_INTCS24@avit.ac.in]
+- **Email**: [Contact through EcoInnovators platform]
 
 ### License
 
