@@ -4,7 +4,49 @@
 
 This model is designed for solar photovoltaic (PV) panel detection in satellite imagery as part of the EcoInnovators Ideathon 2026 challenge.
 
-### Model Architecture
+### At a glance
+
+<div align="center">
+
+![YOLOv8](https://img.shields.io/badge/Model-YOLOv8-7C3AED?style=flat-square)
+![Input](https://img.shields.io/badge/Input-640×640-blue?style=flat-square)
+![Inference](https://img.shields.io/badge/Inference-Roboflow-5B8CFF?style=flat-square)
+![Challenge](https://img.shields.io/badge/Challenge-EcoInnovators%202026-16A34A?style=flat-square)
+
+**Detect solar photovoltaic panels in satellite imagery and estimate their image-level presence and bounding-box area.**
+
+</div>
+
+### Reported evaluation snapshot
+
+| Metric | Value in this repository |
+|---|---:|
+| Image-level accuracy | 0.892 |
+| Precision | 0.847 |
+| Recall | 0.923 |
+| F1-score | 0.883 |
+| Area MAE | 1,247 px² |
+| Area RMSE | 2,156 px² |
+| Area MAPE | 12.3% |
+
+### Inference workflow
+
+```mermaid
+flowchart LR
+    A[Satellite image tile] --> B[640 × 640 input]
+    B --> C[YOLOv8 PV detector]
+    C --> D[Bounding boxes and confidence scores]
+    D --> E[Image-level PV presence]
+    D --> F[Sum detected box areas]
+    E --> G[Evaluation and reporting]
+    F --> G
+```
+
+> **Evaluation context:** The metrics above are reproduced from this repository's documentation. Review the dataset split, evaluation methodology, and limitations below when interpreting them. Results may vary across satellite image sources and very small installations.
+
+---
+
+## Model Architecture
 - **Base Model**: YOLOv8 (You Only Look Once v8)
 - **Input Resolution**: 640x640 pixels
 - **Output**: Bounding boxes with confidence scores for PV panels
